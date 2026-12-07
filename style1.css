@@ -1,0 +1,16 @@
+.size{
+    width:400px;
+}
+h1{
+    color: rgb(7, 59, 59);
+    font-size:100
+}
+p{
+    background-color: rgb(140, 176, 210);
+    font-size:50px;
+}
+.link-style{
+    font-size:50px;
+    background-color: rgb(120, 112, 162);
+
+}

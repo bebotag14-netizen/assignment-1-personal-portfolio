@@ -1,0 +1,18 @@
+h1{
+    color: blue;
+   font-size: 100;
+}
+p{
+    color: rgb(0, 0, 11);
+     font-size: 50px;
+}
+h2{
+   font-size: 70px;
+   color: rgb(7, 61, 61);
+}
+.first-line{
+    font-size: 80px;
+}
+table{
+    background-color: burlywood;
+}
